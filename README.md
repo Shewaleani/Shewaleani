@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Aniket Shewale 👋</h1>
 
 <p align="center">
-  MCA student · aspiring backend developer · curious problem-solver
+  MCA student · aspiring developer · curious problem-solver
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 - 🎓 MCA student passionate about coding and building useful things.
 - 🌱 Currently learning **Java, Python, C++, and DBMS**.
-- 🧠 Interested in **backend development, databases, and problem-solving**.
+- 🧠 Interested in **development, databases, and problem-solving**.
 - 🤝 Always happy to learn, collaborate, and take on a new challenge.
 
 ## Tech I'm exploring
@@ -32,8 +32,6 @@
 
 - 💸 [**Everyday Expense Tracker**](https://github.com/Shewaleani/everyday-expense-tracker) — a local-first expense tracker built with Python and SQLite.
 - 🎮 [**BOLD: Tap Rush**](https://github.com/Shewaleani/bold-game) — a tiny browser game.
-- ☕ [**Java Programs**](https://github.com/Shewaleani/Java-programs) — practice projects and programs in Java.
-
 ---
 
 <p align="center"><i>Learning by building, one project at a time.</i></p>
